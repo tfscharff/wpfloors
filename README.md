@@ -17,7 +17,7 @@ also appears in the text list.
 
 ## Status
 
-2.25.0 is the current release. A fresh install has no floors and no maps.
+2.25.1 is the current release. A fresh install has no floors and no maps.
 
 ## Your SVG maps
 
@@ -72,6 +72,10 @@ Download the zip from the latest GitHub release. In wp-admin, go to Plugins → 
 Plugin, choose the zip, then choose **Replace current** if it's already installed.
 
 ## Changelog
+
+### 2.25.1 (2026-11-30)
+
+- The plugin's author is now listed as Thomas Scharff. No change to how the plugin works.
 
 ### 2.25.0 (2026-10-28)
 
