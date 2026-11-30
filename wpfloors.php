@@ -3,7 +3,7 @@
  * Plugin Name:       Floor Maps
  * Description:       Accessible floor maps for a library or any building. Staff upload an SVG map for each floor and add every label (rooms, collections, restrooms, exits and more) under Floor Maps in wp-admin. Show the maps with the [floor_maps] shortcode.
  * Version:           2.25.0
- * Author:            Madeleine Clark Wallace Library
+ * Author:            Thomas Scharff
  * License:           GPL-2.0+
  * Requires at least: 5.6
  * Requires PHP:      7.2
