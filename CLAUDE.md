@@ -5,7 +5,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## What this is
 
 **Floor Maps**: a single-file WordPress plugin (`wpfloors.php`), built for the Wallace Library site
-(library.wheatoncollege.edu, WP Engine) but usable by any site. Staff add floors, upload an SVG map
+(a college library site on WP Engine) but usable by any site. Staff add floors, upload an SVG map
 for each one, and add every label themselves in wp-admin. It is the fourth in-house plugin, after
 `wphours` (Library Hours), `wprooms` (Reserve a Room) and the librarians plugin. Copy their
 conventions, especially `C:\Users\thoma\repos\wphours\CLAUDE.md`.
@@ -194,8 +194,8 @@ Every code change ships as a versioned release, not just a commit:
 ## Site rules that apply here
 
 - Edit this repo locally, then commit and push. Never edit it through the GitHub API.
-- The theme folder `Documents\wheatonlibrary` live-syncs to production. Don't put anything for this
-  plugin there.
+- The library site's theme folder (in Documents, outside `repos`) live-syncs to production. Don't put
+  anything for this plugin there.
 - Never import `mysql.sql` anywhere.
 - Keep designs simple and explainable. Do exactly what was asked, and raise any conflict instead of
   redesigning. Be concise with the user.
