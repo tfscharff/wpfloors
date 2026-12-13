@@ -245,7 +245,7 @@ Plugin, choose the zip, then choose **Replace current** if it's already installe
 ### 2.0.0 (2026-10-13)
 
 - The plugin no longer ships any maps. A fresh install has no floors; each floor's map is an SVG
-  you upload. The built-in Wallace Library drawings are gone.
+  you upload. The built-in floor drawings are gone.
 - SVG only: editors can upload `.svg` files, and unsafe SVGs are refused at upload.
 - Floors from 1.1.0 keep their names and labels but need an SVG map. Data from 1.0.0 isn't carried
   over.
@@ -254,7 +254,7 @@ Plugin, choose the zip, then choose **Replace current** if it's already installe
 
 - Floors are now set up in wp-admin: add, rename, reorder and delete floors, and give each one a
   built-in drawing or an image from the Media Library. Other sites can use their own maps.
-- Sites upgrading from 1.0 keep the five Wallace Library floors and their labels.
+- Sites upgrading from 1.0 keep the five built-in floors and their labels.
 - A floor whose image is missing still shows its list, with a note that the map isn't available.
 
 ### 1.0.1 (2026-10-13)

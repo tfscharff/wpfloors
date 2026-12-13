@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-**Floor Maps**: a single-file WordPress plugin (`wpfloors.php`), built for the Wallace Library site
+**Floor Maps**: a single-file WordPress plugin (`wpfloors.php`), built for one library site
 (a college library site on WP Engine) but usable by any site. Staff add floors, upload an SVG map
 for each one, and add every label themselves in wp-admin. It is the fourth in-house plugin, after
 `wphours` (Library Hours), `wprooms` (Reserve a Room) and the librarians plugin. Copy their
@@ -18,9 +18,9 @@ Call them **floor maps**, never "floor plans": in code, UI text, docs and commit
 ## Status
 
 2.0.0 (2026-10-13). The plugin ships **no maps**: a fresh install has no floors, and each floor's map
-is an SVG the site uploads. The user asked to remove the built-in Wallace drawings, and that's in
+is an SVG the site uploads. The user asked to remove the built-in floor drawings, and that's in
 git history if ever needed (1.0.0 to 1.1.0, traced from photos that were in `source/`). Standalone
-SVG exports of those five drawings were handed to the user in `Downloads\wallace-floor-maps\`.
+SVG exports of those five drawings were handed to the user in a folder in Downloads.
 
 - The option is `{floors: [{slug, name, image}], labels: {slug: [...]}}`, where `image` is the
   attachment ID of the floor's SVG. Data without a `floors` key (1.0) reads as no floors.

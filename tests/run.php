@@ -41,7 +41,7 @@ function add_query_arg( $args, $value = null, $url = null ) {
 	return $url . ( false === strpos( $url, '?' ) ? '?' : '&' ) . http_build_query( $args );
 }
 function get_the_ID() { return 42; }
-function get_bloginfo( $k ) { return 'language' === $k ? 'en-US' : 'Wallace Library'; }
+function get_bloginfo( $k ) { return 'language' === $k ? 'en-US' : 'Example Library'; }
 // Fake Media Library: attachment ID => [mime, file]. SVG files are written to a temp folder.
 $GLOBALS['wpf_dir'] = sys_get_temp_dir() . '/wpfloors-tests';
 @mkdir( $GLOBALS['wpf_dir'] );
