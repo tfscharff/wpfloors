@@ -334,7 +334,7 @@ ok( 1 === preg_match( '/wpfloors_map=third(&amp;|&)wpfloors_from=42/', $html ), 
 
 $full = wpfloors_full_page( 'main', 'https://example.test/about/floor-maps/' );
 ok( 0 === strpos( $full, '<!doctype html><html lang="en-US">' ), 'full page is a document with a language' );
-ok( false !== strpos( $full, '<title>Main Level floor map | Wallace Library</title>' ), 'full page title' );
+ok( false !== strpos( $full, '<title>Main Level floor map | Example Library</title>' ), 'full page title' );
 ok( 1 === substr_count( $full, '<h1>Main Level</h1>' ) && 4 === substr_count( $full, '<h2>' ), 'full page H1, groups as H2' );
 ok( false !== strpos( $full, 'Back to all floor maps' ) && false === strpos( $full, 'Open full-size map' ) && false === strpos( $full, '<script' ), 'back link, no self link, no JS' );
 ok( false !== strpos( wpfloors_full_page( 'third', '' ), '<h1>Third &quot;Floor&quot; &amp; Co</h1>' ), 'full page for another floor' );
